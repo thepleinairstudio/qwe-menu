@@ -1,0 +1,11 @@
+# в репозиторий идут только загрузчик, закрытое ядро, version.json и описание
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/version.json
+!/moonloader
+/moonloader/*
+!/moonloader/QWE Menu.lua
+!/moonloader/qwe_menu_core.dat
